@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dollop Icecreams &amp; Bake House · Freshly churned in Mira Road</title>
+  <meta name="description" content="Small-batch ice creams, ice cream pops, cookies and bakes from Mira Road, Mumbai. No artificial flavouring. No preservatives. Order on WhatsApp.">
+  <meta name="theme-color" content="#3D2352">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== Announcement bar ===== -->
+  <div class="announce" role="note">
+    <span class="announce-dot" aria-hidden="true"></span>
+    <p>Everything is churned fresh after you order, so we need <strong>24 hours</strong>. Order today, enjoy from <strong class="js-earliest">tomorrow</strong>.</p>
+  </div>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#/home" class="logo" aria-label="Dollop Icecreams and Bake House, home">
+        <img src="images/logo.png" alt="Dollop" class="logo-img" width="823" height="750">
+        <span class="logo-sub">Icecreams &amp; Bake House</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Main">
+        <ul>
+          <li><a href="#/menu" data-nav="menu">Menu</a></li>
+          <li><a href="#/explore" data-nav="explore">Explore</a></li>
+          <li><a href="#/party" data-nav="party">Party &amp; Bulk</a></li>
+          <li><a href="#/story" data-nav="story">Our Story</a></li>
+          <li><a href="#/contact" data-nav="contact">Contact</a></li>
+        </ul>
+        <div class="mobile-nav-extra">
+          <a href="#/ice-creams">Ice Creams</a>
+          <a href="#/combos">Combos</a>
+          <a href="#/explore" data-scroll-to="quiz">Which Dollop flavour are you?</a>
+          <p class="hand">psst… order 24 hrs ahead ✦</p>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#/cart" class="cart-btn" aria-label="Your order, 0 items" id="cartBtn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 9V6a3 3 0 0 1 6 0v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </a>
+        <a href="#/menu" class="btn btn-plum btn-sm header-cta">Order now</a>
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- =====================================================
+         1. HOME
+    ====================================================== -->
+    <section class="page" data-page="home" data-title="Freshly churned in Mira Road">
+
+      <!-- Hero -->
+      <div class="hero">
+        <div class="sparkle-field" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="sticker sticker-mango tilt-l">✦ Freshly churned in Mira Road</span>
+            <h1 class="display">Freshly churned.<br><em>Never boring.</em></h1>
+            <p class="lead">Small-batch ice creams, cheeky ice cream pops and bakes that taste like someone actually cared. <strong>No artificial flavouring. No preservatives.</strong> Just the good stuff, made the slow way.</p>
+            <div class="hero-ctas">
+              <a href="#/menu" class="btn btn-rasp btn-lg">Order something now</a>
+              <a href="#/party" class="btn btn-outline-light btn-lg">Planning a party?</a>
+            </div>
+            <ul class="hero-trust" aria-label="Highlights">
+              <li><span aria-hidden="true">★</span> 5.0 local listing · 4.0 on Zomato</li>
+              <li><span aria-hidden="true">✿</span> 100% veg</li>
+              <li><span aria-hidden="true">₹</span> Prices upfront, always</li>
+            </ul>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-blob ph" style="--ph:#D4BFAB">
+              <span class="ph-label">hero-tubs.png</span>
+              <img src="images/hero-tubs.png" alt="Dollop tubs of Kala Khatta, Maple Walnut and Milk Chocolate Chip ice cream">
+            </div>
+            <span class="float-sticker fs-1 hand">The Sunshine Friend ☀</span>
+            <span class="float-sticker fs-2 hand">The Chaotic Extrovert ✦</span>
+            <span class="float-badge">No<br>preservatives</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Marquee -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Freshly churned</span><i>✦</i><span>No artificial flavouring</span><i>✦</i><span>No preservatives</span><i>✦</i><span>Made in Mira Road</span><i>✦</i><span>Bulk orders welcome</span><i>✦</i>
+          <span>Freshly churned</span><i>✦</i><span>No artificial flavouring</span><i>✦</i><span>No preservatives</span><i>✦</i><span>Made in Mira Road</span><i>✦</i><span>Bulk orders welcome</span><i>✦</i>
+        </div>
+      </div>
+
+      <!-- Two paths -->
+      <div class="section">
+        <div class="container">
+          <div class="section-head center">
+            <p class="eyebrow">What brings you here?</p>
+            <h2 class="h2">Pick your path</h2>
+          </div>
+          <div class="paths">
+            <article class="path-card path-craving">
+              <span class="sticker sticker-rasp tilt-r">fast lane</span>
+              <h3 class="h3">Craving something now?</h3>
+              <p>Browse the full menu with prices right there, add to your order and send it on WhatsApp in under a minute. Delivered fresh from <strong class="js-earliest">tomorrow</strong>.</p>
+              <div class="chip-row">
+                <a class="chip" href="#/menu/icecream">Ice creams</a>
+                <a class="chip" href="#/menu/pops">Pops</a>
+                <a class="chip" href="#/menu/cookies">Cookies</a>
+                <a class="chip" href="#/menu/bakes">Bakes</a>
+              </div>
+              <a href="#/menu" class="btn btn-plum">Browse the menu →</a>
+              <p class="hand path-note">for the 11 PM cravings</p>
+            </article>
+            <article class="path-card path-party">
+              <span class="sticker sticker-olive tilt-l">plan ahead</span>
+              <h3 class="h3">Planning a party?</h3>
+              <p>Big tubs, pop party packs, dessert boxes and custom labels. Tell us the date, headcount and budget, and we'll send a quote on WhatsApp.</p>
+              <ul class="tick-list">
+                <li>Birthdays, office parties, haldis, house parties</li>
+                <li>From 10 guests to 200+</li>
+                <li>Give us at least 3 days' notice</li>
+              </ul>
+              <a href="#/party" class="btn btn-plum">Plan a bulk order →</a>
+              <p class="hand path-note">birthdays, office parties, shaadi snacks</p>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick reorder (only when favourites / last order exist) -->
+      <div class="section section-tight" id="reorderStrip" hidden>
+        <div class="container">
+          <div class="reorder-box">
+            <div class="reorder-head">
+              <div>
+                <p class="eyebrow">Welcome back ♥</p>
+                <h2 class="h3">Your usuals</h2>
+              </div>
+              <button class="btn btn-rasp" id="reorderLastBtn" hidden>Reorder last order</button>
+            </div>
+            <p class="muted small" id="reorderLastText"></p>
+            <div class="mini-row" id="reorderFavs"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Best sellers -->
+      <div class="section bg-sand">
+        <div class="container">
+          <div class="section-head split">
+            <div>
+              <p class="eyebrow">The ones everyone fights over</p>
+              <h2 class="h2">Best sellers</h2>
+            </div>
+            <a href="#/explore" class="link-arrow">See everything new &amp; seasonal →</a>
+          </div>
+          <div class="grid grid-4" id="homeBestsellers"></div>
+        </div>
+      </div>
+
+      <!-- 24 hour pre-order note -->
+      <div class="section bg-mango preorder">
+        <div class="container preorder-grid">
+          <div>
+            <p class="eyebrow">The question we get the most</p>
+            <h2 class="h2">"Can I get it today?"</h2>
+            <p class="lead-dark">Honest answer: <strong>tomorrow</strong> 💛 Every tub is churned fresh <em>after</em> you order. No sitting in a freezer for weeks. That's why we ask for a 24-hour heads up.</p>
+            <div class="date-card">
+              <span class="hand">order today →</span>
+              <strong class="js-earliest-long">tomorrow</strong>
+              <span class="small">earliest delivery</span>
+            </div>
+          </div>
+          <ol class="steps">
+            <li><span class="step-n">1</span><div><h3>Pick your treats</h3><p>Every price is right there on the menu. No "DM for price".</p></div></li>
+            <li><span class="step-n">2</span><div><h3>Choose a date</h3><p>Tomorrow or later. Bulk orders: 3+ days ahead.</p></div></li>
+            <li><span class="step-n">3</span><div><h3>Send it on WhatsApp</h3><p>Your order is pre-filled. We confirm, you pay on UPI.</p></div></li>
+            <li><span class="step-n">4</span><div><h3>Freshly churned &amp; delivered</h3><p>Packed in insulated boxes so it reaches you perfectly frozen.</p></div></li>
+          </ol>
+        </div>
+      </div>
+
+      <!-- Personalities -->
+      <div class="section">
+        <div class="container">
+          <div class="section-head split">
+            <div>
+              <p class="eyebrow">Every flavour has a personality</p>
+              <h2 class="h2">Meet the gang</h2>
+            </div>
+            <a href="#/explore" data-scroll-to="quiz" class="btn btn-outline">Which Dollop flavour are you? ✦</a>
+          </div>
+          <div class="persona-grid" id="homePersonas"></div>
+        </div>
+      </div>
+
+      <!-- Reviews -->
+      <div class="section bg-sand">
+        <div class="container">
+          <div class="section-head split">
+            <div>
+              <p class="eyebrow">Word on the street (and the group chat)</p>
+              <h2 class="h2">People keep coming back</h2>
+            </div>
+            <div class="rating-summary">
+              <div><strong>5.0</strong><span>local listing<br>9 reviews</span></div>
+              <div><strong>4.0</strong><span>on Zomato</span></div>
+            </div>
+          </div>
+          <p class="sample-note">Sample reviews: replace with real customer reviews before launch.</p>
+          <div class="reviews-grid" id="homeReviews"></div>
+        </div>
+      </div>
+
+      <!-- Instagram -->
+      <div class="section">
+        <div class="container">
+          <div class="section-head split">
+            <div>
+              <p class="eyebrow">@dollopofficial_</p>
+              <h2 class="h2">The daily scoop</h2>
+            </div>
+            <a href="https://www.instagram.com/dollopofficial_/" target="_blank" rel="noopener" class="btn btn-outline">Follow on Instagram ↗</a>
+          </div>
+          <div class="insta-grid" id="instaGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         2. MENU
+    ====================================================== -->
+    <section class="page" data-page="menu" data-title="Menu">
+      <div class="page-hero">
+        <div class="container">
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="#/home">Home</a><span>/</span><span aria-current="page">Menu</span></nav>
+          <div class="page-hero-row">
+            <div>
+              <h1 class="h1">The Dollop Menu</h1>
+              <p class="lead-dark">Every flavour, every price, right here. Zero "DM for price" energy.</p>
+            </div>
+            <label class="search">
+              <span class="sr-only">Search the menu</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              <input type="search" id="menuSearch" placeholder="Search mango, cookies, walnut…" autocomplete="off">
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <div class="container">
+          <div class="tabs" role="tablist" aria-label="Menu categories" id="menuTabs">
+            <button role="tab" class="tab is-active" aria-selected="true" data-cat="all">All</button>
+            <button role="tab" class="tab" aria-selected="false" data-cat="icecream">Ice Creams</button>
+            <button role="tab" class="tab" aria-selected="false" data-cat="pops">Ice Cream Pops</button>
+            <button role="tab" class="tab" aria-selected="false" data-cat="cookies">Cookies</button>
+            <button role="tab" class="tab" aria-selected="false" data-cat="bakes">Cakes &amp; Bakes</button>
+            <button role="tab" class="tab" aria-selected="false" data-cat="combos">Combos</button>
+            <button role="tab" class="tab tab-fav" aria-selected="false" data-cat="favs">♥ Favourites</button>
+          </div>
+          <div class="chip-row diet-row" id="menuDiet" aria-label="Dietary filters">
+            <span class="small muted">Filter:</span>
+            <button class="chip chip-toggle" aria-pressed="false" data-diet="eggless">Eggless</button>
+            <button class="chip chip-toggle" aria-pressed="false" data-diet="nutFree">Nut-free</button>
+            <button class="chip chip-toggle" aria-pressed="false" data-diet="dairyFree">Dairy-free</button>
+            <span class="small muted push-right" id="menuCount" aria-live="polite"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="section section-tight">
+        <div class="container">
+          <div class="inline-note">
+            <span class="sticker sticker-mango">24h</span>
+            <p>Everything is made to order. Order today, enjoy from <strong class="js-earliest">tomorrow</strong>. Sizes and allergens are on each product page. <span class="muted">(Sample prices)</span></p>
+          </div>
+          <div class="grid grid-4" id="menuGrid"></div>
+          <div class="empty-state" id="menuEmpty" hidden>
+            <p class="hand big">nothing here… yet</p>
+            <p id="menuEmptyText">No treats match that. Try another search or clear the filters.</p>
+            <button class="btn btn-outline" id="menuReset">Clear filters</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="section section-tight">
+        <div class="container">
+          <div class="banner banner-mint">
+            <div>
+              <h2 class="h3">Feeding a crowd?</h2>
+              <p>Bulk tubs, pop party packs and dessert boxes for 10 to 200+ guests, with their own order form.</p>
+            </div>
+            <a href="#/party" class="btn btn-plum">Go to Party &amp; Bulk →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         3. ICE CREAMS CATEGORY
+    ====================================================== -->
+    <section class="page" data-page="ice-creams" data-title="Ice Creams & Sorbets">
+      <div class="page-hero page-hero-mango">
+        <div class="container">
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="#/home">Home</a><span>/</span><a href="#/menu">Menu</a><span>/</span><span aria-current="page">Ice Creams</span></nav>
+          <div class="page-hero-row">
+            <div>
+              <h1 class="h1">Ice Creams &amp; Sorbets</h1>
+              <p class="lead-dark">Churned in small batches with real fruit, real nuts and real chocolate. Every premium ingredient has a cheaper substitute. <em>We chose none of them.</em></p>
+            </div>
+            <div class="size-guide">
+              <p class="hand">size guide</p>
+              <p><strong>Regular tub</strong> · 250 ml · serves 2</p>
+              <p><strong>Big tub</strong> · 500 ml · serves 4</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <div class="container">
+          <div class="chip-row" id="icFilters" aria-label="Filter ice creams by mood">
+            <button class="chip chip-toggle" aria-pressed="true" data-mood="all">All scoops</button>
+            <button class="chip chip-toggle" aria-pressed="false" data-mood="chocolatey">Chocolatey</button>
+            <button class="chip chip-toggle" aria-pressed="false" data-mood="fruity">Fruity</button>
+            <button class="chip chip-toggle" aria-pressed="false" data-mood="nutty">Nutty</button>
+            <button class="chip chip-toggle" aria-pressed="false" data-mood="tangy">Tangy &amp; sorbets</button>
+            <button class="chip chip-toggle" aria-pressed="false" data-mood="different">Something different</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="section section-tight">
+        <div class="container">
+          <div class="grid grid-4" id="icGrid"></div>
+          <div class="info-strip">
+            <div><span class="info-ic" aria-hidden="true">❄</span><div><h3>Insulated packing</h3><p>Packed in insulated boxes so it stays frozen for the ride.</p></div></div>
+            <div><span class="info-ic" aria-hidden="true">⌂</span><div><h3>Mira Road &amp; nearby</h3><p>Delivery around Mira Road, Bhayandar and Dahisar. Or order on Zomato.</p></div></div>
+            <div><span class="info-ic" aria-hidden="true">✦</span><div><h3>Party tubs available</h3><p>Need 2 litres of Birthday Party? <a href="#/party">Ask for a bulk quote</a>.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         4. PRODUCT DETAIL (rendered by script.js)
+    ====================================================== -->
+    <section class="page" data-page="product" data-title="Product">
+      <div class="container" id="productView"></div>
+    </section>
+
+    <!-- =====================================================
+         5. EXPLORE
+    ====================================================== -->
+    <section class="page" data-page="explore" data-title="Explore">
+      <div class="page-hero page-hero-plum">
+        <div class="sparkle-field" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="container">
+          <nav class="crumbs crumbs-light" aria-label="Breadcrumb"><a href="#/home">Home</a><span>/</span><span aria-current="page">Explore</span></nav>
+          <h1 class="h1">Explore</h1>
+          <p class="lead">Not sure what you want? Same. Let's figure it out together.</p>
+          <div class="chip-row explore-nav">
+            <button class="chip chip-light" data-scroll-to="best">Best Sellers</button>
+            <button class="chip chip-light" data-scroll-to="new">New</button>
+            <button class="chip chip-light" data-scroll-to="seasonal">Seasonal</button>
+            <button class="chip chip-light" data-scroll-to="finder">Flavour Finder</button>
+            <button class="chip chip-light chip-hot" data-scroll-to="quiz">Personality Quiz ✦</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="section section-tight" id="best">
+        <div class="container">
+          <div class="section-head split"><div><p class="eyebrow">Tried, tested, reordered</p><h2 class="h2">Best Sellers</h2></div></div>
+          <div class="scroll-row" id="exploreBest"></div>
+        </div>
+      </div>
+      <div class="section section-tight" id="new">
+        <div class="container">
+          <div class="section-head split"><div><p class="eyebrow">Fresh out of the churner</p><h2 class="h2">New</h2></div></div>
+          <div class="scroll-row" id="exploreNew"></div>
+        </div>
+      </div>
+      <div class="section section-tight" id="seasonal">
+        <div class="container">
+          <div class="section-head split"><div><p class="eyebrow">Here for a good time, not a long time</p><h2 class="h2">Seasonal</h2></div></div>
+          <div class="scroll-row" id="exploreSeasonal"></div>
+        </div>
+      </div>
+
+      <!-- Flavour Finder -->
+      <div class="section bg-sand" id="finder">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow">Flavour Finder</p>
+            <h2 class="h2">What are you craving?</h2>
+            <p class="muted">Pick as many moods as you like, then choose a format.</p>
+          </div>
+          <div class="finder-moods" id="finderMoods">
+            <button class="mood-card" aria-pressed="false" data-mood="chocolatey"><span class="mood-emoji" aria-hidden="true">🍫</span><strong>Chocolatey</strong><span>Deep, cocoa-ey, comforting</span></button>
+            <button class="mood-card" aria-pressed="false" data-mood="fruity"><span class="mood-emoji" aria-hidden="true">🥭</span><strong>Fruity</strong><span>Bright, juicy, real fruit</span></button>
+            <button class="mood-card" aria-pressed="false" data-mood="nutty"><span class="mood-emoji" aria-hidden="true">🌰</span><strong>Nutty</strong><span>Crunchy, toasty, buttery</span></button>
+            <button class="mood-card" aria-pressed="false" data-mood="tangy"><span class="mood-emoji" aria-hidden="true">🫐</span><strong>Tangy &amp; nostalgic</strong><span>School-gate gola vibes</span></button>
+            <button class="mood-card" aria-pressed="false" data-mood="different"><span class="mood-emoji" aria-hidden="true">🍿</span><strong>Something different</strong><span>Surprise me, please</span></button>
+          </div>
+          <div class="finder-format">
+            <span class="small muted">Format:</span>
+            <div class="chip-row" id="finderFormat">
+              <button class="chip chip-toggle" aria-pressed="true" data-format="any">Any</button>
+              <button class="chip chip-toggle" aria-pressed="false" data-format="icecream">Scoop tub</button>
+              <button class="chip chip-toggle" aria-pressed="false" data-format="pops">Pop</button>
+              <button class="chip chip-toggle" aria-pressed="false" data-format="bake">Bake / cookie</button>
+            </div>
+            <div class="finder-actions">
+              <button class="btn btn-ghost" id="finderClear">Clear</button>
+              <button class="btn btn-plum" id="finderGo">Show my picks</button>
+            </div>
+          </div>
+          <div id="finderResults" class="finder-results" aria-live="polite"></div>
+        </div>
+      </div>
+
+      <!-- Personality Quiz -->
+      <div class="section bg-mint" id="quiz">
+        <div class="container">
+          <div class="section-head center">
+            <p class="eyebrow">Personality Quiz</p>
+            <h2 class="h2">Which Dollop flavour are you?</h2>
+            <p class="muted">5 questions. Zero judgement. One very accurate ice cream.</p>
+          </div>
+          <div class="quiz" id="quizBox"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         6. COMBOS
+    ====================================================== -->
+    <section class="page" data-page="combos" data-title="Combos">
+      <div class="page-hero">
+        <div class="container">
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="#/home">Home</a><span>/</span><a href="#/menu">Menu</a><span>/</span><span aria-current="page">Combos</span></nav>
+          <h1 class="h1">Combos &amp; Celebration Packs</h1>
+          <p class="lead-dark">Our favourite pairings, bundled up with a little discount. Because choosing just one is a scam.</p>
+          <div class="stat-row">
+            <div><strong>4</strong><span>ready-made bundles</span></div>
+            <div><strong>Up to 15%</strong><span>off vs buying separately</span></div>
+            <div><strong>24 hrs</strong><span>pre-order</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="filter-bar">
+        <div class="container">
+          <div class="chip-row" id="comboTabs">
+            <button class="chip chip-toggle" aria-pressed="true" data-ctype="all">All combos</button>
+            <button class="chip chip-toggle" aria-pressed="false" data-ctype="weekend">Weekend treats</button>
+            <button class="chip chip-toggle" aria-pressed="false" data-ctype="party">Party packs</button>
+            <button class="chip chip-toggle" aria-pressed="false" data-ctype="gifting">Gifting</button>
+          </div>
+        </div>
+      </div>
+      <div class="section section-tight">
+        <div class="container">
+          <div class="combo-grid" id="comboGrid"></div>
+          <div class="banner banner-plum">
+            <div>
+              <h2 class="h3">Need a combination for 20+ guests?</h2>
+              <p>Mix tubs, pops and bakes your way. Send us the details and we'll put together a quote.</p>
+            </div>
+            <a href="#/party" class="btn btn-rasp">Build a custom box →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         7. PARTY & BULK ORDERS
+    ====================================================== -->
+    <section class="page" data-page="party" data-title="Party & Bulk Orders">
+      <div class="party-hero">
+        <div class="confetti-bg" aria-hidden="true"></div>
+        <div class="container party-hero-grid">
+          <div>
+            <nav class="crumbs" aria-label="Breadcrumb"><a href="#/home">Home</a><span>/</span><span aria-current="page">Party &amp; Bulk</span></nav>
+            <p class="hand big-hand">POV: all the Dollop flavours got invited to a party</p>
+            <h1 class="h1">Party &amp; Bulk Orders</h1>
+            <p class="lead-dark">Birthdays, office parties, haldis, society events, pickleball leagues (yes, really). Tell us what you're planning and we'll take it from there.</p>
+            <div class="stat-row">
+              <div><strong>3+ days</strong><span>advance notice</span></div>
+              <div><strong>10–200+</strong><span>guests</span></div>
+              <div><strong>Custom</strong><span>labels &amp; boxes</span></div>
+            </div>
+          </div>
+          <div class="ph party-photo" style="--ph:#CDEBD3">
+            <span class="ph-label">party-hero.png</span>
+            <img src="images/party-hero.png" alt="A spread of Dollop tubs and pops at a party">
+          </div>
+        </div>
+      </div>
+
+      <div class="section section-tight">
+        <div class="container">
+          <div class="grid grid-3 packages">
+            <article class="pkg-card">
+              <span class="sticker sticker-mango tilt-r">popular</span>
+              <h3 class="h3">Party tubs</h3>
+              <p>1 litre and 2 litre tubs of any flavour, with scoops and cups on request.</p>
+              <p class="price">from ₹899 <small>/ litre · sample</small></p>
+            </article>
+            <article class="pkg-card">
+              <span class="sticker sticker-rasp tilt-l">kids love it</span>
+              <h3 class="h3">Pop party packs</h3>
+              <p>Mango and Raspberry pops in packs of 25 or 50, packed to stay frozen.</p>
+              <p class="price">from ₹2,750 <small>/ 25 pops · sample</small></p>
+            </article>
+            <article class="pkg-card">
+              <span class="sticker sticker-olive tilt-r">gifting</span>
+              <h3 class="h3">Custom dessert boxes</h3>
+              <p>Cookies, mawa cake, bark and kalakand, with your logo or a custom note.</p>
+              <p class="price">from ₹650 <small>/ box · sample</small></p>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <div class="section bg-sand">
+        <div class="container bulk-layout">
+          <form class="form-card" id="bulkForm" novalidate>
+            <div class="form-head">
+              <h2 class="h2">Tell us about your event</h2>
+              <p class="muted">Takes about 2 minutes. Hitting send opens WhatsApp with everything filled in, so there are no 20-message back-and-forths.</p>
+            </div>
+            <div class="form-grid">
+              <label class="field"><span>Your name *</span><input type="text" id="bName" required autocomplete="name" placeholder="Rohan Mehta"></label>
+              <label class="field"><span>Phone / WhatsApp *</span><input type="tel" id="bPhone" required inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit number"></label>
+              <label class="field"><span>Event type *</span>
+                <select id="bEvent" required>
+                  <option value="">Choose one</option>
+                  <option>Birthday party</option>
+                  <option>Office / corporate event</option>
+                  <option>Wedding / haldi / mehendi</option>
+                  <option>Society or community event</option>
+                  <option>Festive gifting (Diwali, Rakhi…)</option>
+                  <option>Sports / college event</option>
+                  <option>Something else</option>
+                </select>
+              </label>
+              <label class="field"><span>Event date * <em class="hint" id="bDateHint"></em></span><input type="date" id="bDate" required></label>
+              <label class="field"><span>Number of guests / quantity *</span><input type="number" id="bGuests" required min="10" max="2000" placeholder="e.g. 40"></label>
+              <label class="field"><span>Budget</span>
+                <select id="bBudget">
+                  <option value="">Not sure yet</option>
+                  <option>Under ₹3,000</option>
+                  <option>₹3,000 – ₹6,000</option>
+                  <option>₹6,000 – ₹12,000</option>
+                  <option>₹12,000 – ₹25,000</option>
+                  <option>₹25,000+</option>
+                </select>
+              </label>
+              <fieldset class="field field-full">
+                <legend>Flavours you're eyeing</legend>
+                <div class="check-chips" id="bFlavours"></div>
+              </fieldset>
+              <label class="field field-full"><span>Delivery area</span><input type="text" id="bArea" placeholder="e.g. Hatkesh, Mira Road East"></label>
+              <label class="field field-full"><span>Customisation notes</span><textarea id="bNotes" rows="4" placeholder="Custom labels, a name on the box, eggless, nut-free, serving cups, a theme…"></textarea></label>
+            </div>
+            <p class="form-error" id="bulkError" role="alert" hidden></p>
+            <div class="form-foot">
+              <p class="small muted">We reply on WhatsApp with a final quote. Nothing is charged until you confirm.</p>
+              <button type="submit" class="btn btn-rasp btn-lg">Send enquiry on WhatsApp</button>
+            </div>
+          </form>
+
+          <aside class="bulk-side">
+            <div class="side-card side-mango">
+              <h3 class="h4">⏳ Why 3+ days?</h3>
+              <p>Bulk orders are churned and baked specially for you. More guests = more churning, so we need a little extra time to get it right.</p>
+            </div>
+            <div class="side-card">
+              <h3 class="h4">Quick party maths</h3>
+              <label class="field"><span>Guests: <strong id="estGuestsOut">30</strong></span>
+                <input type="range" id="estGuests" min="10" max="200" step="5" value="30">
+              </label>
+              <ul class="est-list" id="estList"></ul>
+              <p class="small muted">Rough estimate with sample prices. Your final quote may differ.</p>
+            </div>
+            <div class="side-card side-mint">
+              <h3 class="h4">Bulk FAQs</h3>
+              <details><summary>Can I mix flavours?</summary><p>Yes. Pick up to 5 flavours for one order.</p></details>
+              <details><summary>Do you do custom labels?</summary><p>Yes, for 25+ tubs or boxes. Share your logo on WhatsApp.</p></details>
+              <details><summary>How is it delivered?</summary><p>In insulated boxes, scheduled 1–2 hours before your event.</p></details>
+              <details><summary>Advance payment?</summary><p>50% to confirm the date, the rest on delivery (sample policy).</p></details>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         8. OUR STORY
+    ====================================================== -->
+    <section class="page" data-page="story" data-title="Our Story">
+      <div class="page-hero page-hero-plum">
+        <div class="sparkle-field" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="container story-hero">
+          <div>
+            <nav class="crumbs crumbs-light" aria-label="Breadcrumb"><a href="#/home">Home</a><span>/</span><span aria-current="page">Our Story</span></nav>
+            <h1 class="display">Every premium ingredient has a cheaper substitute.</h1>
+            <p class="hand big-hand light">We chose none of them.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="container story-grid">
+          <div class="story-copy">
+            <p class="eyebrow">How it started</p>
+            <h2 class="h2">A small kitchen in Mira Road with big opinions about ice cream</h2>
+            <p>Dollop started with a simple idea: ice cream should taste like what it says on the tub. Real Ratnagiri mangoes in the mango. Real walnuts in the maple walnut. Actual jamun in the kala khatta. No artificial flavouring, no preservatives, no shortcuts.</p>
+            <p>Everything is churned and baked in small batches, only after you order. That's why we ask for 24 hours. It's also why it tastes the way it does.</p>
+            <p>Somewhere along the way the flavours got personalities (the Mango Pop is <em>definitely</em> the Sunshine Friend), our Instagram got a little chaotic, and Mira Road started ordering. We're still a small team that packs every order by hand, and we'd like to keep it that way.</p>
+          </div>
+          <div class="story-photo ph" style="--ph:#E7DDD5">
+            <span class="ph-label">story-kitchen.png</span>
+            <img src="images/story-kitchen.png" alt="Hands packing Dollop tubs in the kitchen">
+            <span class="float-sticker fs-3 hand">packed by hand, every time ♥</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="section bg-sand">
+        <div class="container">
+          <div class="section-head center"><p class="eyebrow">The Dollop promise</p><h2 class="h2">What goes in (and what never does)</h2></div>
+          <div class="grid grid-4 promise-grid">
+            <div class="promise"><span class="promise-ic" aria-hidden="true">✦</span><h3>Freshly churned</h3><p>Made to order in small batches. Never mass-produced, never weeks old.</p></div>
+            <div class="promise"><span class="promise-ic" aria-hidden="true">✿</span><h3>No artificial flavouring</h3><p>Flavour comes from fruit, nuts, cocoa and spices. That's it.</p></div>
+            <div class="promise"><span class="promise-ic" aria-hidden="true">❄</span><h3>No preservatives</h3><p>Which is exactly why it needs to be eaten fresh (not a problem, we've noticed).</p></div>
+            <div class="promise promise-dark"><span class="promise-ic" aria-hidden="true">♥</span><h3>100% vegetarian</h3><p>FSSAI licensed kitchen. Lic. No. 21526020002404.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="container">
+          <div class="section-head center"><p class="eyebrow">Little milestones</p><h2 class="h2">The story so far</h2></div>
+          <ol class="timeline">
+            <li><span class="tl-dot"></span><div><h3>The first batch</h3><p>A handful of flavours, a home churner and friends acting as taste-testers.</p></div></li>
+            <li><span class="tl-dot"></span><div><h3>Instagram happened</h3><p>Memes, POVs and flavour personalities. People started sliding into our DMs for tubs.</p></div></li>
+            <li><span class="tl-dot"></span><div><h3>Live on Zomato · 2026</h3><p>Now you can order us the lazy way too.</p></div></li>
+            <li><span class="tl-dot"></span><div><h3>Official Associate Partner · Aug 2026</h3><p>Ryze Sports Pickleball League, Season 1. Ice cream is a sport now.</p></div></li>
+            <li><span class="tl-dot tl-now"></span><div><h3>This website</h3><p>So you can see every flavour and price without having to DM us. You're welcome.</p></div></li>
+          </ol>
+          <div class="center mt-lg"><a href="#/menu" class="btn btn-rasp btn-lg">Taste the story →</a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         9. CONTACT
+    ====================================================== -->
+    <section class="page" data-page="contact" data-title="Contact">
+      <div class="page-hero">
+        <div class="container">
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="#/home">Home</a><span>/</span><span aria-current="page">Contact</span></nav>
+          <h1 class="h1">Say hi (we reply fast)</h1>
+          <p class="lead-dark">Orders, bulk enquiries, collabs or just telling us Maple Walnut changed your life. All welcome.</p>
+        </div>
+      </div>
+
+      <div class="section section-tight">
+        <div class="container">
+          <div class="grid grid-3 channels">
+            <a class="channel-card ch-wa" href="https://wa.me/917977897552" target="_blank" rel="noopener">
+              <span class="ch-ic" aria-hidden="true">💬</span>
+              <h2 class="h4">WhatsApp</h2>
+              <p>+91 79778 97552</p>
+              <span class="sticker sticker-mint">fastest reply</span>
+            </a>
+            <a class="channel-card ch-ig" href="https://www.instagram.com/dollopofficial_/" target="_blank" rel="noopener">
+              <span class="ch-ic" aria-hidden="true">📸</span>
+              <h2 class="h4">Instagram</h2>
+              <p>@dollopofficial_</p>
+              <span class="sticker sticker-rasp">for the memes</span>
+            </a>
+            <a class="channel-card ch-zo js-zomato" href="#" target="_blank" rel="noopener">
+              <span class="ch-ic" aria-hidden="true">🛵</span>
+              <h2 class="h4">Zomato</h2>
+              <p>Dollop Icecreams And Bakehouse</p>
+              <span class="sticker sticker-mango">live since 2026</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="section section-tight">
+        <div class="container contact-layout">
+          <div class="contact-info">
+            <div class="side-card">
+              <h2 class="h4">Find us</h2>
+              <address>2105, Shubh Atika, Gaurav Samruddhi,<br>Hatkesh, Zone 1, Mira Road,<br>Mumbai, Maharashtra</address>
+              <a class="link-arrow" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Shubh+Atika+Gaurav+Samruddhi+Hatkesh+Mira+Road">Open in Google Maps ↗</a>
+            </div>
+            <div class="side-card side-mango">
+              <h2 class="h4">Kitchen hours <small class="muted">(sample)</small></h2>
+              <dl class="hours">
+                <div><dt>Mon – Fri</dt><dd>11:00 AM – 9:00 PM</dd></div>
+                <div><dt>Sat – Sun</dt><dd>11:00 AM – 10:30 PM</dd></div>
+                <div><dt>Orders</dt><dd>24 hours in advance</dd></div>
+              </dl>
+            </div>
+            <div class="map-box ph" style="--ph:#E7DDD5">
+              <span class="ph-label">Map: Hatkesh, Mira Road</span>
+              <iframe title="Map showing Dollop in Hatkesh, Mira Road" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Gaurav%20Samruddhi%20Hatkesh%20Mira%20Road&amp;z=15&amp;output=embed"></iframe>
+            </div>
+          </div>
+
+          <form class="form-card" id="contactForm" novalidate>
+            <h2 class="h3">Send us a message</h2>
+            <p class="muted small">This opens WhatsApp with your message ready to send.</p>
+            <div class="form-grid">
+              <label class="field"><span>Name *</span><input type="text" id="cName" required autocomplete="name"></label>
+              <label class="field"><span>Phone</span><input type="tel" id="cPhone" inputmode="numeric" maxlength="10" placeholder="Optional"></label>
+              <fieldset class="field field-full">
+                <legend>What's it about?</legend>
+                <div class="check-chips" id="cTopic">
+                  <label><input type="radio" name="topic" value="General question" checked><span>General question</span></label>
+                  <label><input type="radio" name="topic" value="Existing order"><span>Existing order</span></label>
+                  <label><input type="radio" name="topic" value="Bulk / party order"><span>Bulk / party</span></label>
+                  <label><input type="radio" name="topic" value="Collab"><span>Collab</span></label>
+                  <label><input type="radio" name="topic" value="Feedback"><span>Feedback</span></label>
+                </div>
+              </fieldset>
+              <label class="field field-full"><span>Message *</span><textarea id="cMsg" rows="5" required placeholder="Type away…"></textarea></label>
+            </div>
+            <p class="form-error" id="contactError" role="alert" hidden></p>
+            <button type="submit" class="btn btn-plum btn-lg">Send on WhatsApp</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="section bg-sand">
+        <div class="container narrow">
+          <div class="section-head center"><p class="eyebrow">Before you DM</p><h2 class="h2">Quick answers</h2></div>
+          <div class="faq">
+            <details open><summary>Can I get it today?</summary><p>Not quite. Everything is churned fresh after you order, so we need 24 hours. Order today and it's yours from tomorrow. Bulk orders need 3+ days.</p></details>
+            <details><summary>How do I pay?</summary><p>Once we confirm your order on WhatsApp, pay by UPI. Or order through Zomato and pay there.</p></details>
+            <details><summary>Where do you deliver?</summary><p>Mira Road, Bhayandar and nearby areas. For anything further, message us and we'll check.</p></details>
+            <details><summary>Is everything vegetarian?</summary><p>Yes, 100%. Sorbets and pops are dairy-free. Allergens are listed on every product page.</p></details>
+            <details><summary>How long does it stay fresh?</summary><p>No preservatives, so eat ice creams within 7 days (kept at −18°C) and bakes within 3–4 days. Honestly, it won't last that long.</p></details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         10. CART / ORDER SUMMARY
+    ====================================================== -->
+    <section class="page" data-page="cart" data-title="Your order">
+      <div class="page-hero">
+        <div class="container">
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="#/menu">Menu</a><span>/</span><span aria-current="page">Order summary</span></nav>
+          <h1 class="h1">Your order</h1>
+          <p class="lead-dark">Check it, pick a delivery date, and send it to us on WhatsApp. No payment here. We confirm first, then you pay on UPI.</p>
+        </div>
+      </div>
+
+      <div class="section section-tight">
+        <div class="container">
+          <div class="empty-state" id="cartEmpty" hidden>
+            <p class="hand big">your cart is giving… empty</p>
+            <p>Basic human needs: 1. Air 2. Water 3. ____ (fill this in)</p>
+            <div class="chip-row center-row">
+              <a href="#/menu" class="btn btn-plum">Browse the menu</a>
+              <a href="#/explore" data-scroll-to="quiz" class="btn btn-outline">Take the flavour quiz</a>
+            </div>
+          </div>
+
+          <div class="cart-layout" id="cartLayout">
+            <div class="cart-main">
+              <div class="cart-card">
+                <div class="cart-card-head">
+                  <h2 class="h4">Items (<span id="sumCount">0</span>)</h2>
+                  <button class="btn-text" id="clearCart">Clear all</button>
+                </div>
+                <ul class="cart-items" id="cartItems"></ul>
+                <a href="#/menu" class="link-arrow">+ Add more treats</a>
+              </div>
+
+              <form class="form-card" id="checkoutForm" novalidate>
+                <h2 class="h3">Delivery details</h2>
+                <div class="form-grid">
+                  <label class="field"><span>Name *</span><input type="text" id="oName" required autocomplete="name"></label>
+                  <label class="field"><span>Phone / WhatsApp *</span><input type="tel" id="oPhone" required inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit number" autocomplete="tel-national"></label>
+                  <label class="field"><span>Delivery date * <em class="hint">(earliest: <span class="js-earliest">tomorrow</span>)</em></span><input type="date" id="oDate" required></label>
+                  <label class="field"><span>Time slot *</span>
+                    <select id="oSlot" required>
+                      <option value="12 PM – 3 PM">12 PM – 3 PM</option>
+                      <option value="3 PM – 6 PM" selected>3 PM – 6 PM</option>
+                      <option value="6 PM – 9 PM">6 PM – 9 PM</option>
+                      <option value="Self pick-up">Self pick-up (Hatkesh)</option>
+                    </select>
+                  </label>
+                  <label class="field field-full"><span>Delivery address *</span><textarea id="oAddress" rows="2" required placeholder="Flat, building, area (Mira Road / Bhayandar)" autocomplete="street-address"></textarea></label>
+                  <label class="field field-full"><span>Notes for the kitchen</span><input type="text" id="oNotes" placeholder="Birthday note, ring the bell twice, extra spoons…"></label>
+                </div>
+              </form>
+            </div>
+
+            <aside class="cart-side">
+              <div class="summary-card">
+                <h2 class="h4">Order summary</h2>
+                <dl class="summary-lines">
+                  <div><dt>Subtotal</dt><dd id="sumSubtotal">₹0</dd></div>
+                  <div><dt>Delivery <small>(free over ₹799)</small></dt><dd id="sumDelivery">₹0</dd></div>
+                  <div class="summary-total"><dt>Total</dt><dd id="sumTotal">₹0</dd></div>
+                </dl>
+                <p class="small muted">Sample prices. Final amount is confirmed on WhatsApp.</p>
+                <p class="form-error" id="checkoutError" role="alert" hidden></p>
+                <button class="btn btn-rasp btn-lg btn-block" id="placeOrder">
+                  Place order on WhatsApp
+                </button>
+                <p class="small center muted">Opens WhatsApp with your order pre-filled.</p>
+                <div class="or-line"><span>or</span></div>
+                <a class="btn btn-outline btn-block js-zomato" href="#" target="_blank" rel="noopener">Order on Zomato instead</a>
+              </div>
+              <div class="side-card side-mango">
+                <p class="hand">what happens next?</p>
+                <ol class="mini-steps">
+                  <li>We confirm on WhatsApp (usually within the hour)</li>
+                  <li>You pay via UPI</li>
+                  <li>We churn, pack &amp; deliver on your date</li>
+                </ol>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#/home" class="logo logo-light" aria-label="Dollop home">
+          <img src="images/logo.png" alt="Dollop" class="logo-img logo-img-footer" width="823" height="750">
+        </a>
+        <p>Freshly churned ice creams, pops and bakes from Mira Road. No artificial flavouring. No preservatives.</p>
+        <p class="hand footer-hand">made with too much love ✦</p>
+      </div>
+      <div>
+        <h2 class="footer-h">Menu</h2>
+        <ul>
+          <li><a href="#/ice-creams">Ice Creams</a></li>
+          <li><a href="#/menu/pops">Ice Cream Pops</a></li>
+          <li><a href="#/menu/cookies">Cookies</a></li>
+          <li><a href="#/menu/bakes">Cakes &amp; Bakes</a></li>
+          <li><a href="#/combos">Combos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-h">Dollop</h2>
+        <ul>
+          <li><a href="#/explore">Explore</a></li>
+          <li><a href="#/party">Party &amp; Bulk Orders</a></li>
+          <li><a href="#/story">Our Story</a></li>
+          <li><a href="#/contact">Contact &amp; FAQs</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-h">Order &amp; follow</h2>
+        <ul>
+          <li><a href="https://wa.me/917977897552" target="_blank" rel="noopener">WhatsApp · 79778 97552</a></li>
+          <li><a href="https://www.instagram.com/dollopofficial_/" target="_blank" rel="noopener">Instagram · @dollopofficial_</a></li>
+          <li><a class="js-zomato" href="#" target="_blank" rel="noopener">Zomato</a></li>
+        </ul>
+        <address class="footer-addr">2105, Shubh Atika, Gaurav Samruddhi, Hatkesh, Zone 1, Mira Road, Mumbai</address>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> Dollop Bakehouse · FSSAI Lic. No. 21526020002404</p>
+      <p>All prices shown are sample prices.</p>
+    </div>
+  </footer>
+
+  <!-- Sticky mobile cart -->
+  <a href="#/cart" class="sticky-cart" id="stickyCart" hidden>
+    <span class="sticky-count" id="stickyCount">0 items</span>
+    <span class="sticky-total" id="stickyTotal">₹0</span>
+    <span class="sticky-go">View order →</span>
+  </a>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
